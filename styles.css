@@ -725,6 +725,173 @@ html, body {
   border-radius: 8px;
 }
 
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 1024px) {
+  .slide {
+    padding: 24px 28px 84px;
+    overflow-y: auto;
+    justify-content: flex-start;
+  }
+
+  .slide-cover,
+  .slide-vision {
+    justify-content: center;
+  }
+
+  .slide-body {
+    justify-content: flex-start;
+    flex: 0 0 auto;
+  }
+
+  .grid-2-web,
+  .split-mobile,
+  .grid-2-even,
+  .dual-web {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    height: auto;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .browser-media img {
+    max-height: 46vh;
+  }
+
+  .phone-frame img {
+    max-height: 42vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .slide {
+    padding: 18px 16px 86px;
+  }
+
+  .slide-cover {
+    justify-content: center;
+  }
+
+  .slide-vision {
+    justify-content: flex-start;
+    padding-top: 22px;
+  }
+
+  .slide-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-bottom: 10px;
+  }
+
+  .header-brand {
+    display: none;
+  }
+
+  .slide-title {
+    font-size: 1.15rem;
+  }
+
+  .cover-title {
+    font-size: 1.5rem;
+  }
+
+  .logo-badge img {
+    height: 60px;
+  }
+
+  .presenter-card {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 10px;
+    padding: 10px 16px;
+    font-size: 0.88rem;
+  }
+
+  .grid-3,
+  .stat-strip,
+  .roadmap-grid,
+  .vision-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  /* Swipeable horizontal phone showcase on mobile */
+  .phone-trio {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .phone-card {
+    flex: 0 0 74%;
+    scroll-snap-align: center;
+  }
+
+  .phone-frame img {
+    max-height: 48vh;
+  }
+
+  .vision-wrap {
+    height: auto;
+    gap: 16px;
+  }
+
+  .vision-badge {
+    padding: 10px 22px;
+    font-size: 1rem;
+  }
+
+  .vision-quote-km {
+    font-size: 1.4rem;
+  }
+
+  .vision-ring {
+    width: 300px;
+    height: 300px;
+  }
+
+  .vision-ring.inner {
+    width: 210px;
+    height: 210px;
+  }
+
+  .vision-footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .vision-footer > div {
+    text-align: center !important;
+  }
+
+  .hud {
+    padding: 6px 10px;
+    gap: 6px;
+    bottom: 10px;
+  }
+
+  .hud button {
+    width: 30px;
+    height: 30px;
+    font-size: 0.82rem;
+  }
+
+  .overview-modal {
+    padding: 24px 16px;
+  }
+}
+
 .stat-card {
   background: var(--surface);
   border-radius: 16px;
